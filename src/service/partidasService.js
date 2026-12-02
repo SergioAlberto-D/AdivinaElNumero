@@ -52,7 +52,7 @@ partidasRoutes.get("/", (req, res) => {
     return res.status(200).json(partidas);
 });
 
-partidasRoutes.post("/:id/adivinar", (req, res) => {
+partidasRoutes.patch("/:id/adivinar", (req, res) => {
     const id = Number(req.params.id);
     const { numero } = req.body;
 
